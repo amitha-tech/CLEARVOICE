@@ -75,31 +75,31 @@ The objective of CLEARVOICE is to demonstrate the practical application of digit
 ## Application Screenshots
 
 ### 1. CLEARVOICE Interface
-![Main Interface](screenshots/01-title.png)
+![Main Interface](screenshots01-title.png.png)
 
 ### 2. Processing Mode Selection
-![Processing Modes](screenshots/02-processing-modes.png)
+![Processing Modes](screenshots02-processingmodes.png.png)
 
 ### 3. Noise Profile Selection
-![Noise Profile](screenshots/03-noise-profile.png)
+![Noise Profile](screenshots03-noiseprofile.png.png)
 
 ### 4. Audio Enhancement Options
-![Enhancement Options](screenshots/04-enhancement-options.png)
+![Enhancement Options](screenshots04-enhancementoptions.png.png)
 
 ### 5. Audio Processing Results
-![Audio Results](screenshots/05-audio-results.png)
+![Audio Results](screenshots05-audioresults.png.png)
 
 ### 6. Download Options
-![Download Options](screenshots/06-download-options.png)
+![Download Options](screenshot06-downloadoptions.png.png)
 
 ### 7. Signal Analysis
-![Signal Analysis](screenshots/07-signal-analysis.png)
+![Signal Analysis](screenshots07-signalanalysis.png.png)
 
 ### 8. Filter Response Graphs
-![Filter Response](screenshots/08-filter-response-graphs.png)
+![Filter Response](screenshots08-filterresponsegraphs.png.png)
 
 ### 9. Performance Analysis
-![Performance Analysis](screenshots/09-performance-status.png)
+![Performance Analysis](screenshots09-performancestatus.png.png)
 
 
 ## Author
