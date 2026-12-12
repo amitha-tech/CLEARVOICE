@@ -71,6 +71,37 @@ The objective of CLEARVOICE is to demonstrate the practical application of digit
 - Automatic subtitle generation.
 - Advanced machine-learning-based noise reduction.
 
+- 
+## Application Screenshots
+
+### 1. CLEARVOICE Interface
+![Main Interface](screenshots/01-title.png)
+
+### 2. Processing Mode Selection
+![Processing Modes](screenshots/02-processing-modes.png)
+
+### 3. Noise Profile Selection
+![Noise Profile](screenshots/03-noise-profile.png)
+
+### 4. Audio Enhancement Options
+![Enhancement Options](screenshots/04-enhancement-options.png)
+
+### 5. Audio Processing Results
+![Audio Results](screenshots/05-audio-results.png)
+
+### 6. Download Options
+![Download Options](screenshots/06-download-options.png)
+
+### 7. Signal Analysis
+![Signal Analysis](screenshots/07-signal-analysis.png)
+
+### 8. Filter Response Graphs
+![Filter Response](screenshots/08-filter-response-graphs.png)
+
+### 9. Performance Analysis
+![Performance Analysis](screenshots/09-performance-status.png)
+
+
 ## Author
 
 **Amitha Thomas**
