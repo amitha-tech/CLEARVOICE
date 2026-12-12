@@ -33,10 +33,9 @@ The application provides an interactive interface for uploading audio, processin
 Clone this repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/amitha-tech/CLEARVOICE.git
 cd CLEARVOICE
 ```
-
 Install dependencies:
 
 ```bash
